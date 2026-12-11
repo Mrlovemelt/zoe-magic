@@ -126,9 +126,13 @@ def check_job(directory, stage):
         audio_mode = text_field(draft, "audioMode", f"{prefix}.audioMode", options={"recorded", "silent"})
         if audio_mode == "recorded":
             text_field(draft, "audioClip", f"{prefix}.audioClip", file=True)
-            text_field(draft, "audioAssetId", f"{prefix}.audioAssetId")
-        elif audio_mode == "silent" and (draft.get("audioClip") or draft.get("audioAssetId")):
-            errors.append(f"{prefix}: clear both audio fields on a silent draft")
+            if not any(
+                isinstance(draft.get(key), str) and draft[key].strip()
+                for key in ("audioAssetId", "audioBinding")
+            ):
+                errors.append(f"{prefix}: provide audioAssetId or an explicit direct audioBinding")
+        elif audio_mode == "silent" and any(draft.get(key) for key in ("audioClip", "audioAssetId", "audioBinding")):
+            errors.append(f"{prefix}: clear audio fields on a silent draft")
         for still, still_prefix in records(draft.get("stills"), f"{prefix}.stills"):
             text_field(still, "path", f"{still_prefix}.path", file=True)
             text_field(still, "role", f"{still_prefix}.role")

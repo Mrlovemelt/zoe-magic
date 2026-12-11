@@ -2,7 +2,7 @@
 
 A short, vertical animated interview set at a Las Vegas adult convention. The comedic beat is the gap between the guest's cheerful confidence and Zoe's increasingly dry disbelief. The guest's video appearance is an original Vegas superfan character. His performance comes from the real recording. Zoe's early character art came from a written appearance description and was selected for the role without a photo input on that round.
 
-The [video release](../videos/README.md) includes the 40.50s CGI export, the 36.47s clay technique study, and a 7.04s illustrated character beat. These preserve three distinct visual treatments for comparison.
+The [3D videos](../videos/README.md) include the 40.50s CGI export. The [archive](../archive/README.md) holds the 36.47s clay technique study and 7.04s illustrated character beat.
 
 ## Creative decisions
 

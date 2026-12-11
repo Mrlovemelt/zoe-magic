@@ -9,7 +9,9 @@
 !/templates/
 !/tools/
 !/videos/
-!/.agents/
+!/workflow/
+!/zoe/
+!/archive/
 !/projects/
 
 /projects/*

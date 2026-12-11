@@ -1,30 +1,6 @@
 {
   "version": 1,
   "scope": "Video workbench, reviewed 2026-12-10. Paths are relative to the original workbench. File SHA-256 is a snapshot fingerprint; pcmSHA256 is decoded WAV sample data. Folder entries identify archive groups rather than an exhaustive file list.",
-  "sourceChats": [
-    {
-      "id": "01a1d0f1-a4bb-72a3-a43d-2f51aa110624",
-      "scope": "Production, user approvals and raw-take direction",
-      "keyTurns": {
-        "stillOnly": "01a21f39-9fe5-7b10-8858-7fa9b0cab9c0",
-        "rawDirection": "01a21f49-8a60-7052-b01c-2b934eeedde0",
-        "styleLock": "01a21ec3-ab84-7782-bed1-d7172a27e154"
-      }
-    },
-    {
-      "id": "01a21c88-1fd8-7451-80ad-e1cb16400a6d",
-      "scope": "Pulpo transcript, excerpt shortlist and alternate cuts"
-    },
-    {
-      "id": "01a21f5b-34ac-7311-95c7-ad39abf00596",
-      "scope": "CapCut audio decision, pickup revisions and export investigation",
-      "keyTurns": {
-        "embeddedSound": "01a21f64-eb45-73d1-8209-fa6b3e8f7e25",
-        "untrimmedSources": "01a21f8d-7c93-7d63-9203-4d5a521c00b4",
-        "export": "01a2201d-9ba9-7953-9acd-b2432ed68641"
-      }
-    }
-  ],
   "folders": [
     {
       "path": "3d-listening-insert-01",
@@ -644,14 +620,14 @@
       "role": "Exact historical prompt",
       "bytes": 3507,
       "sha256": "7f426fbf42cc4aefac23337fd47a6f320b8b6132cf9e57faad6fdff87401c034",
-      "trackedCopy": "cases/prompts/avn-paper-audio-first.txt"
+      "trackedCopy": "archive/prompts/avn-paper-audio-first.txt"
     },
     {
       "path": "tests/paper-cut-05-expressive/prompt.txt",
       "role": "Exact historical prompt",
       "bytes": 8173,
       "sha256": "482177275862ca43da586c37ba69d2aa3ab01e97a6be121cffd4909f11a485db",
-      "trackedCopy": "cases/prompts/avn-paper-expressive.txt"
+      "trackedCopy": "archive/prompts/avn-paper-expressive.txt"
     },
     {
       "path": "3d-pass-02/prompts/B-eyelashes.txt",

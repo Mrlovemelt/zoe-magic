@@ -1,6 +1,6 @@
 # Zoe Magic video workflow
 
-Read [README.md](README.md) for the project map. Use the repository skills under [.agents/skills](.agents/skills/) to run a new audio-led interview. See [docs/lessons.md](docs/lessons.md) before adopting a historical recipe.
+Read [README.md](README.md) for the project map. Use the [workflow skills](workflow/) for a new audio-led interview and the [Zoe skills](zoe/) for her production look and performance. See [docs/lessons.md](docs/lessons.md) before adopting a historical recipe.
 
 ## Standing video editing preference
 

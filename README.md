@@ -1,44 +1,29 @@
 # Zoe Magic · Interview video production
 
-This repository turns two animated Zoe Nightingale interviews into a reusable workflow. It starts with a creative interview and the recording, then covers excerpt selection, character design, environment and props, draft generation, review, and editor handoff.
+Two installable skill packs capture the lessons from the Zoe Nightingale animated interviews. Use the **workflow** on any interview. Use the **Zoe pack** when you need her sculpted 3D character, rendering style and performance.
 
-## Watch the videos
+| Start here | What it contains |
+| --- | --- |
+| [Provider-neutral workflow](workflow/README.md) | Four skills for creative intake and recorded audio, visual references, draft requests, and review and handoff. Use the same production brief with ZeroGen, Higgsfield MCP or CLI, or another provider whose model supports the needed references. |
+| [Zoe 3D skill pack](zoe/README.md) | Three skills covering the approved character design, 3D prompt strategy, and audio-led performance and native camera movement. |
+| [Current 3D videos](videos/README.md) | The Pulpo production benchmark and AVN CGI comparison. |
+| [Archive](archive/README.md) | Earlier risograph, paper, claymation and illustration studies. |
+| [Refinement and automation plan](docs/creative-direction.md) | How to verify the look across shots before automating audio prep, request building and verification. |
 
-[Four original video outputs](videos/README.md) include the newest Pulpo edit, the AVN CGI cut, and the earlier clay and illustration studies. Sculpted 3D is the lead direction. The [creative direction and production plan](docs/creative-direction.md) covers what to carry forward, how to lock the look and which steps to automate once it holds across interviews.
+## Install
 
-## Start a new interview
-
-The local tools use Python 3.11 or later and the standard library.
-
-```sh
-python3 tools/interview_job.py new my-interview
-python3 tools/interview_job.py check projects/my-interview --stage intake
-```
-
-Open the generated `interview.md` for the creative conversation and `job.json` for the production record. Put a copy of the source recording in the job's local `media/` directory and record its path. [Workflow and commands](docs/workflow.md)
-
-## Use the right character approach
-
-| Case | Character approach | What it teaches |
-| --- | --- | --- |
-| [AVN / Vegas Superfan](cases/avn.md) | An original, invented guest design performs the recorded guest's words. Zoe uses a selected host design developed initially from a written description. | Build continuity from approved art, keep the offscreen speaker offscreen, and compare paper, clay and CGI treatments without conflating styles with identities. |
-| [El Pulpo Mecanico](cases/pulpo.md) | Duane Flatmo is a recognizable, stylized likeness. Zoe retains her approved CGI identity. The real sculpture has its own documentary reference. | Separate likeness, rendering and physical construction. Stage a credible cause and reaction, then give the editor full takes and an explicit soundtrack choice. |
-
-[Lessons shared across interviews](docs/lessons.md) · [Evidence and media inventory](cases/evidence.json)
-
-## Use the skills
-
-| Stage | Skill | Output |
-| --- | --- | --- |
-| Creative interview and audio | [interview-intake-audio](.agents/skills/interview-intake-audio/SKILL.md) | Brief, source receipt, auditions or locked audio, cue ledger |
-| Characters, location and props | [interview-visual-references](.agents/skills/interview-visual-references/SKILL.md) | Evidence-bound reference pack and visual proof |
-| Prompt and generation | [interview-video-draft](.agents/skills/interview-video-draft/SKILL.md) | Versioned recipe, run receipt and full raw takes when authorized |
-| Review and delivery | [interview-video-handoff](.agents/skills/interview-video-handoff/SKILL.md) | Reviewed media index, soundtrack decision, editable handoff when requested |
-
-## Repository and media
-
-Git tracks the playbook, reusable tools, case evidence and selected historical prompts. The four review MP4s are available as [GitHub release downloads](https://github.com/Mrlovemelt/zoe-magic/releases/tag/video-study-v1). The original production folders, raw takes and source media are indexed in the local workbench. Reproducing a past edit requires its original workbench files. Historical provider IDs and receipts describe past runs and approvals.
+Use Python 3.11 or later. This installs both packs in your personal Codex skills directory.
 
 ```sh
-python3 tools/interview_job.py verify-archive
+git clone https://github.com/Mrlovemelt/zoe-magic.git
+cd zoe-magic
+python3 tools/install_skills.py
 ```
+
+Pass `workflow` or `zoe` to install just that pack. For a project-specific install, run `python3 tools/install_skills.py --dest /path/to/project/.agents/skills`. The installer copies the skill folders and their references, and reports any existing names. In a new session, try `$interview-intake-audio` for a new recording or `$zoe-3d-character` for the character setup.
+
+## Cases and evidence
+
+- [El Pulpo Mecanico](cases/pulpo.md) follows Duane Flatmo's recognizable stylized likeness, Zoe's established 3D character, and documentary references for the sculpture.
+- [AVN / Vegas Superfan](cases/avn.md) follows an original guest design performing the recorded interview, with multiple render and audio approaches.
+- [Shared lessons](docs/lessons.md) records the failure modes, and the [workbench index](cases/evidence.json) records historical source paths and hashes. A checkout includes the skills, selected stills and prompts. The four MP4s are [release downloads](https://github.com/Mrlovemelt/zoe-magic/releases/tag/video-study-v1). Reproducing a past edit requires its original workbench files.

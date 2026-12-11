@@ -36,7 +36,8 @@
       ],
       "audioMode": "",
       "audioClip": "",
-      "audioAssetId": ""
+      "audioAssetId": "",
+      "audioBinding": ""
     }
   ],
   "delivery": {
