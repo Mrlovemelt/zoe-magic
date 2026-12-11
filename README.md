@@ -2,6 +2,10 @@
 
 This repository turns two animated Zoe Nightingale interviews into a reusable workflow. It starts with a creative interview and the recording, then covers excerpt selection, character design, environment and props, draft generation, review, and editor handoff.
 
+## Watch the videos
+
+[Four original video outputs](videos/README.md) include the newest Pulpo edit, the AVN CGI cut, and the earlier clay and illustration studies. Sculpted 3D is the lead direction. The [creative direction and production plan](docs/creative-direction.md) covers what to carry forward, how to lock the look and which steps to automate once it holds across interviews.
+
 ## Start a new interview
 
 The local tools use Python 3.11 or later and the standard library.
@@ -33,7 +37,7 @@ Open the generated `interview.md` for the creative conversation and `job.json` f
 
 ## Repository and media
 
-Git tracks the playbook, reusable tools, case evidence and selected historical prompts. The original production folders and media remain in the workbench alongside the repo. The inventory locates the key files and records hashes for the inspected evidence. A checkout contains the workflow and case notes. Reproducing a past edit also requires access to its original workbench files. Historical provider IDs and receipts describe past runs and approvals.
+Git tracks the playbook, reusable tools, case evidence and selected historical prompts. The four review MP4s are available as [GitHub release downloads](https://github.com/Mrlovemelt/zoe-magic/releases/tag/video-study-v1). The original production folders, raw takes and source media are indexed in the local workbench. Reproducing a past edit requires its original workbench files. Historical provider IDs and receipts describe past runs and approvals.
 
 ```sh
 python3 tools/interview_job.py verify-archive

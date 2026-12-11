@@ -2,6 +2,8 @@
 
 A short, vertical animated interview set at a Las Vegas adult convention. The comedic beat is the gap between the guest's cheerful confidence and Zoe's increasingly dry disbelief. The guest's video appearance is an original Vegas superfan character. His performance comes from the real recording. Zoe's early character art came from a written appearance description and was selected for the role without a photo input on that round.
 
+The [video release](../videos/README.md) includes the 40.50s CGI export, the 36.47s clay technique study, and a 7.04s illustrated character beat. These preserve three distinct visual treatments for comparison.
+
 ## Creative decisions
 
 - The user supplied `edit_drunk_tight.mp3` and selected two Midjourney designs recorded in `planning/production-plan.txt`. The designed guest has a lanky silhouette, amber aviators, loud dice/card outfit and cocktail. Zoe's selected artwork establishes the distinctive bow, single visible braid and geometric wardrobe. Its visible design takes priority over the historical prompt's two-braid wording.

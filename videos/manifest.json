@@ -1,0 +1,45 @@
+{
+  "release": "video-study-v1",
+  "files": [
+    {
+      "originalName": "Newest Pulpo ZN.mp4",
+      "releaseAsset": "newest-pulpo-zn.mp4",
+      "role": "Lead sculpted 3D direction",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 57.566667,
+      "bytes": 107427743,
+      "sha256": "2f3ce1988d52336f15bdc96d6537bd4fbb632bbf88f0d0a381ec99c61d074596"
+    },
+    {
+      "originalName": "1112 (1).mp4",
+      "releaseAsset": "avn-sculpted-cgi-1112.mp4",
+      "role": "AVN sculpted CGI comparison with invented guest",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 40.5,
+      "bytes": 76027139,
+      "sha256": "99baabb76f8ff2361ccd09fd6b7991f0c442512915e32b5895d3788416272fd1"
+    },
+    {
+      "originalName": "Zoe-Magic-Claymation-v01.mp4",
+      "releaseAsset": "zoe-magic-claymation-v01.mp4",
+      "role": "Earlier claymation technique study",
+      "width": 480,
+      "height": 854,
+      "seconds": 36.468005,
+      "bytes": 17356498,
+      "sha256": "cc2b5b5c61cc81453146aeb1c2492cb6b6e0b1278eeacfb7b231b1549e4ca14e"
+    },
+    {
+      "originalName": "generation-goal-a-new-character-building-beat-in-the-same-wildly-01-3a3e5197.mp4",
+      "releaseAsset": "avn-illustrated-character-beat.mp4",
+      "role": "Illustration, print texture and pop-in graphic study",
+      "width": 480,
+      "height": 854,
+      "seconds": 7.041667,
+      "bytes": 5240439,
+      "sha256": "fa8bb09ef912fa23a90570c935dacce8fca4549c64533df627aa79d798c12767"
+    }
+  ]
+}

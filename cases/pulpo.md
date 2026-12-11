@@ -2,6 +2,8 @@
 
 A vertical animated celebration of Duane as a maker, using Zoe Nightingale's recorded interview. The story moves from his introduction and the octopus origin to found objects and a live interruption from the sculpture. Duane is an engaged, amused artist. The Vegas guest's visual and acting choices belong to their own case.
 
+The [57.57s Newest Pulpo ZN export](../videos/README.md) is the visual benchmark for the preferred sculpted 3D direction. It is a later cut alongside the recorded draft iterations below.
+
 ## Creative intake and audio selection
 
 The earlier source features another interviewee. Duane introduces himself around 03:26.67. The excerpt search prioritized an artist's insight and a real startle, joke and recovery. The shortlist included a 54.79s “artist at work” audition, the origin story, the collaborators and a childhood prank. Extended auditions proposed separate editorial jumps, including a 1:29 prankster version. The later locked minute is a different montage.
