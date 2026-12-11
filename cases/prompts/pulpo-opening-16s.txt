@@ -1,0 +1,53 @@
+【Generation Goal】
+Create a wild, expressive interview take beside El Pulpo Mecanico at Burning Man at night. Direct the motion, camera and mixed-media graphics from this prompt. All visual inputs are still references, not fixed opening frames. AUDIO FIRST: one continuous playback of @Audio1 governs every shot; camera changes must never restart or rewrite speech.
+
+【Reference Asset Roles】
+@Image1 defines Duane's sculpted CGI face, small gap between two intact upper central incisors, thin silver rectangular glasses, scruff, navy rigid hardhat, orange scarf and charcoal/red work jacket. It supplies identity and rendering, not the studio backdrop or a frozen smile.
+@Image2 defines Zoe's approved face, violet bow, one purple-to-cyan braid, neon coat and accessories. It supplies character design, not the gray sheet, panels or static poses.
+@Image3 defines the close night staging beside the chassis rail, shared shader, relative scale, opposing eyelines and single wired controller. Faces remain governed by @Image1 and @Image2.
+@Image4 defines the original rusty machine's dimensional plates, segmented arms, supporting lattice, ladder, chassis and idle nozzles in this close location. Preserve its mechanical construction, not its fixed pose; do not create an additional rail-mounted controller.
+@Audio1 is the complete original English dialogue and field soundtrack for this take, not merely a voice sample.
+
+【Audio and Articulation Priority — Applies Across Every Shot】
+Play @Audio1 ONCE as one continuous original soundtrack. It is the audio master and the sole clock for the entire performance. Preserve the actual recording, including the exact sequence of words, speaker identities, delivery, pitch, pauses, breaths, room sound and any laughter. Animate the pictures to this playback; do not re-perform, paraphrase or generate dialogue from the written transcript.
+A camera cut changes the image ONLY. It must not restart, replay, skip, truncate, accelerate or crossfade any part of the soundtrack. Continue from the exact next sound after each cut. A word may repeat only if that repetition already exists in @Audio1. No new dialogue, music, score, electronic accents, swooshes, laugh sounds or other effects; graphic transitions are visually expressive and acoustically silent. Retain recorded ambience rather than replacing it.
+Duane (@Image1) owns the recorded male speech; Zoe (@Image2) owns her recorded question. The other person listens without articulating that speech. Begin each mouth movement on its recorded onset, articulate every phoneme through its recorded release, and do not stop for an angle change or smile. Keep speaking eyes and lips readable. At pauses, follow the actual silence rather than repeating a previous phrase to fill it.
+The following is ONE alignment ledger, not a second soundtrack or an instruction to synthesize voices. Estimated times annotate the recording; actual audio always overrides them:
+0.09–1.91, DUANE: Well, my name is Duane Flatmo.
+2.06–3.96, ZOE: And why a fucking octopus?
+4.07–7.19, DUANE: You know, octopuses are really cool animals.
+7.19–7.85: Preserve the recorded pause; no added speech or laughter.
+7.85–10.01, DUANE: I mean, one of the things is,
+10.01–12.77, DUANE: we go down to Mexico two months out of the year,
+12.77–approximately 15.01s, DUANE: and we were always having pulpo tacos.
+15.2s–end: The supplied quiet tail is silent. Finish the natural mouth release before it; keep all remaining motion nonverbal.
+Names/spelling in this annotation do not authorize changing the pronunciation in the recording. Preserve the final word's complete sound and mouth release before settling; any supplied quiet tail remains quiet. Speech timing and completeness outrank camera markers, expressions and graphic accents.
+
+【General Pulpo Motion Rule — Every Shot】
+El Pulpo is a rigid articulated kinetic sculpture, NOT a soft octopus. Preserve the existing curved shape of every metal arm. Each arm moves as a fixed hard assembly rotating at its actual visible mechanical pivots; pipe segments never flex, snake, wave, curl, grow or change curvature.
+Arrange the existing arms into alternating sets around the body: every other arm rises while the intervening arms descend. At the next beat, REVERSE the two sets together: the raised arms lower as their neighbors rise. Repeat this opposing up/down rhythm continuously throughout the scene, including behind dialogue closeups. Show clear simultaneous counter-motion, not all arms following the same direction or one isolated moving arm. Motion remains mechanical and controlled, with slight acceleration/deceleration at the reversal.
+At the same time the existing eyes continuously telescope OUTWARD then INWARD along their straight mechanical linkages, repeatedly and visibly. Keep the same eyes and linkages attached to the head; no elastic stalks or changing eye count. Eyes never freeze while arms move, and arms never freeze to demonstrate the eyes. Their overlapping cycles make the entire machine lively. Draw short pen motion ticks at eye travel and opposing arm pivots. Maintain clearance around people.
+Only actual existing burner tips may emit fire when the soundtrack contains a propane burst. This opening excerpt has no identified fire-burst cue: keep burners idle rather than inventing a blast.
+
+【Subjects and Place】
+Begin already at the close night rail location, with the huge machine immediately behind and above them. Zoe is left, looking right at Duane; Duane is right, looking left at Zoe. Preserve the conversation axis through camera changes and keep them engaged with each other.
+Zoe: same sculpted face and smile; ultraviolet/hot-pink/cobalt oversized coat with acid-green plush fur, two round black-glitter goggles around her neck, rainbow-bedazzled coral megaphone strapped at anatomical LEFT hip, short neon-green belt chains at RIGHT hip. Her single cordless mic with flat RED emblem is in her RIGHT hand, pointed toward the speaking person without covering lips. No headphones. One braid over anatomical RIGHT shoulder.
+Duane is an amused, alert artist telling his own story. His LEFT hand supports the single black wired pendant, cable into machine; his free RIGHT hand gestures. He is not the drunken character from the other interview.
+
+【Source-Timed Camera and Performance】
+0–2s: Close medium on Duane with Zoe listening at frame left and the moving machine overhead. Short fast dolly-in and slight low angle; keep Duane visibly articulating the entire introduction from the alignment ledger, then settle only at its recorded release.
+2–4s: Whip-reframe to Zoe before her recorded question begins. Her three-quarter face stays clearly visible through the entire question and final consonant. Big smile, raised-brow curiosity, eyes toward Duane. Torn neon paper wedge and scratch question mark behind her head, clear of lips/eyes. The soundtrack continues without a cut.
+4–7.2s: Snap to a low canted Duane close-up before his next onset. Keep his face articulating the whole first answer through its recorded release, even if the release falls after this approximate camera window. Exaggerated cheeks and brows, moving mechanical forms above his shoulder. No new voice or replay at this cut.
+7.2–7.8s: Only during the actual pause, a very quick silent Zoe listening reaction with crinkled eyes and broad smile, jagged cyan/magenta background graphic cutout. Return to Duane BEFORE his next audible onset around 7.85s; never let this insert swallow a syllable.
+7.8–10s: Tight over-Zoe's-shoulder view of Duane's unobscured speaking face; a short lateral slide and small angle accent while the SAME continuous recorded answer resumes. His eyes flick toward the machine then back to Zoe. No pause-filling words.
+10–12.8s: Match-action angle jump into a more intimate Duane close-up. Animate his actual ongoing sentence across the cut, with eyebrow accents and a quick push/pull; do not restart the sentence or replay the word at the cut. Painted background color-plane flashes and scratch contour echoes remain clear of his lips.
+12.8s–end: Pull into a lively medium two-shot with Duane's face still large enough to read through the final phrase. Zoe listens with a broad engaged smile and follows his glance. Keep the final word and mouth release intact. The supplied quiet tail begins at 15.2s: use it for a nonverbal held reaction and continuing machine motion, never extra dialogue, vocal laughter or a goodbye. Neighboring rigid arms move in opposition while eyes continuously telescope out/in.
+All visual accents obey these recorded speech boundaries. If a camera marker conflicts with the sound, move the picture change, not a word in the recording.
+
+【Rendering, Graphics and Energy】
+Solid sculpted 3D heads, cloth, fur and modeled metal, matte painted shadow planes, crisp beveled rusty plates and round pipes, real occlusion/contact shadows; warm worklamp key and cool night rim. Broken thick-to-thin BLACK ink edges, scratch hatching and offset drawn contours stay conspicuous on characters and machinery. Preserve modeled volume, not a filtered photograph or flat cartoon.
+Make mixed-media effects frequent and visibly animated: jagged ink strokes write themselves on; paper-cut silhouettes and torn neon color fields briefly replace patches of BACKGROUND; rough brush wipes bridge selected angle changes; pen arrows trace opposed joint motion and eye travel; small graphic impact bursts accent eyebrows and gestures. Combine dimensional characters with these graphic cutouts in the same shot. Effects are a rendering/compositing layer, not physical newspaper pasted to coats. Keep all speaking eyes/lips clean. Fine film grain and slight highlight halation bind the image.
+Fast anticipation, facial squash/overshoot, blinks, shifting eye focus, shoulders and hands; bow/braid/fur/chains follow through. Zoe laughs exactly when laughter is present in her recorded performance, with corresponding breath/shoulder/mouth motion; otherwise she reacts silently and warmly while Duane speaks. Do not fabricate laugh audio or turn listening into lip-sync.
+【Maintain Consistency】
+Approved identities, wardrobe, prop ownership, close night location and original rigid machine structure persist through every dynamic angle. Complete original speech and readable articulation take priority over graphics and cut count. The alternating rigid-arm rhythm and continuous straight-line eye travel persist as a general background behavior, not just one cutaway.
+Final audio reminder: preserve one uninterrupted original playback of @Audio1; no synthesized replacement words, cut-triggered repeats or clipped phrase endings.

@@ -1,0 +1,21 @@
+{
+  "sampleRate": 44100,
+  "channels": 2,
+  "sampleWidth": 2,
+  "expectedFrames": 661500,
+  "blocks": [
+    {
+      "path": "../pulpo-development-01/interview-selection/extended-edits/quote-pulls/Q1-keeping-the-crowd-warm.wav",
+      "startFrame": 0,
+      "endFrame": 118188
+    },
+    {
+      "path": "../pulpo-hardhat-animation-test-01/audio/exact-original.wav",
+      "startFrame": 0,
+      "endFrame": 499212
+    },
+    {
+      "silenceFrames": 44100
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+【Generation Goal】
+Create a wildly animated, face-led experimental paper-collage interview outside AVN in Las Vegas. Push the characters' expressions and physical performance much further: manic joyful interest from Zoe, outrageous tipsy confidence from the man, constant expressive changes and surprising face-centered edits. Generate new staging from references only, with no locked first frame and no video reference.
+
+【Audio Priority】
+@Audio1 is the original dialogue performance to reuse, not a sample for a new voice or a newly written performance. Use the speech in that recording as the dialogue soundtrack. Preserve its actual words, speakers, vocal identity, pitch, accent, slurring, breaths, pauses and timing. Match visible mouth movement to that recording.
+The first voice belongs to Zoe asking her complete question; the second belongs to the man delivering his complete answer. He must finish the entire final sentence before the scene ends. There is no additional written speech script.
+All instructions about manic energy, expressions and effects below apply ONLY to the visible animation, not to the recorded vocal delivery. Quiet tail remains quiet reaction time. Add no words, laughter audio, music, sound effects or voice transformations. Picture cuts never cut off the man's answer.
+
+【Image Roles】
+@Image1 defines ONE Zoe's giant head, long nose, huge toothy grin, sparkly bow, single purple-to-blue braid, petite dressed silhouette and geometric white jacket/black bodysuit costume. This is the cleaned-skin reference. Exclude its gray studio mat and rectangular presentation frame.
+@Image2 defines ONE older man, his huge bald head, gray hair, amber glasses, dice/card shirt, gold jewelry, tattoos, red trousers and cocktail.
+@Image3 refines the SAME Zoe's face shape and clean even under-eye skin, purple eyeshadow and printed detail. Its closed-mouth pose is not an acting instruction; her performance is much bigger and toothier.
+@Image4 refines the SAME man's detailed face, heavy uneven eyelids, flushed nose and tipsy grin.
+@Image5 defines the brightly lit Vegas street outside the AVN entrance, warm gold marquee, palms, neon and violet night.
+@Image6 defines Zoe's black handheld mic with hot-pink KISSING LIPS on the square black/cream flag. It is a scene prop, NOT a subject for its own close-up.
+
+【Face-to-Face Blocking — Essential】
+Zoe is on screen LEFT, with her chest and nose turned toward the man on screen RIGHT. He turns his chest and nose toward Zoe on the LEFT. Their pupils track each other's eyes and faces, with constant clear engagement. They must not stand in parallel facing the same direction.
+Establish this opposing orientation in a lively waist-up two-shot. In Zoe's close-ups she looks screen-right to him; in his close-ups he looks screen-left to her. Reverse angles show the partner's shoulder or cream paper head-edge at the near frame edge where useful. Keep the camera on one side of their conversation axis so those eyelines stay coherent. Vary camera height, distance and angle without making them address the viewer.
+They lean toward each other, rebound slightly, turn their shoulders and react to each other's movements; the interaction is active, not two flat portraits facing forward.
+
+【Much More Character Animation】
+Zoe is broadly smiling with visible TEETH for most of the sequence. Her face repeatedly changes between a gigantic delighted question-mouth, wide-eyed fascination, one eyebrow high and the other lowered, happy squint, an astonished toothy grin, and an enormous silent laughing expression. Lift cheeks, move brows emphatically, change eye shapes and tilt/rotate her head between readable poses. Keep her recognizable long nose and narrow facial structure.
+Animate her upper body too: buoyant shoulder bounces, forward torso leans and rebounds, an enthusiastic free-hand flourish, a quick recoil of delighted disbelief, then another forward lean. Her mic hand follows each speaker naturally while remaining below the mouth. Her large bow and long braid have clear delayed follow-through and elastic settling.
+The man goes from heavy tipsy eyelids to enormous wide eyes, eyebrows popping, crooked grin to a big speaking mouth, and back to a smug delighted smile. Give him expressive head tilts, a loose shoulder roll and a small chest-forward boast, with a free-hand explaining gesture. His original cocktail remains steady enough to read.
+Make real pose changes and facial shape changes on successive speech beats, with bold anticipation, quick cartoon overshoot, squash/stretch and elastic settling. Avoid merely opening/closing mouths on otherwise motionless heads. Preserve phoneme articulation while exaggerating the surrounding expression. The listener reacts visually but never mouths the other person's words or adds spoken laughter.
+
+【Editing: Faces and Reactions Only】
+Use roughly eight to ten lively shots/reframings across the scene, motivated by the recording rather than a rigid dialogue schedule. Mix expressive Zoe close-ups, expressive man close-ups, tighter eye/brow or smile details that still read as a face, engaging waist-up two-shots and over-the-shoulder reactions.
+NO microphone-only close-up. NO drink, jewelry or hand-only insert. EVERY SHOT is about one or both lead faces and their interaction. Microphone and cocktail may remain naturally within those face-led frames.
+Start with their mutual eye contact and Zoe's animated question; snap into her face as she beams. Cut to him answering, then a startled delighted Zoe reaction while his recording continues. Use a low-angle face close-up for his boast, a playful reverse angle over her shoulder, and an exaggerated face-to-face two-shot. Return to him for the whole final sentence and finish on their exchanged grins in the quiet tail.
+Use sudden punch-ins, tilted cuts, whip reframings and quick paper wipes, but always reestablish whose face is looking toward whom. Keep his speech continuous through all picture edits. Retain the small four-point tooth twinkle on an existing tooth in a natural grin.
+
+【Wild Paper-Collage Motion and Effects】
+Tactile torn cream edges, shallow cardstock thickness, riso halftone, uncoated paper fibers and layered printed scenery. Let characters bend like expressive articulated paper puppets, with graphic replacement-animation face shapes and fluid mouth articulation.
+At transitions, tear a diagonal paper edge open to reveal the next FACE; snap a hand-printed starburst behind an exaggerated head reaction; let paper strips briefly curl and recoil at the frame edges; use brief duotone ink separation, distressed photocopy bursts, smear-shaped motion lines, frame-gate weave and expressive graphic perspective shifts. Vary effects between cuts rather than repeating one transition.
+Give background layers lively shallow parallax, little folded-paper flexes and neon-shaped cutout pulses. Add visible film grain, dust and edge scratches without covering eyes or lip closures. The result should feel like a manic handmade collage music-video edit with an original interview soundtrack, not a slideshow with a mild zoom.
+
+【Clean Zoe Skin and Stable Anatomy】
+Preserve Zoe's NEW cleaned under-eye skin from @Image1 and @Image3. Keep purple eyeshadow on her upper eyelids, but no red horizontal blush band, rash-like patches or blotchy freckles underneath her eyes. Keep face skin evenly warm peach/coral; put stronger grunge on paper, clothes, background and frame edges rather than adding red damage to her cheeks. Do not reintroduce flushed under-eyes when she smiles.
+Exactly one head, two arms and TWO legs per person. Keep Zoe's single braid visibly hair and outside her leg silhouettes. Use waist-up framing; no body double exposures, cloned heads or duplicate-limb trails. Zoe holds the lips mic in her anatomical right hand, man holds cocktail in his anatomical right hand, and their free hands remain separate.
+Preserve original faces, costumes, coherent teeth and readable amber glasses. Both faces remain brightly lit by warm marquee light. Background people are clearly adult, clothed and peripheral; the adult joke remains verbal.

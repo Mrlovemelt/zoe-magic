@@ -1,0 +1,264 @@
+{
+  "source": "edit_drunk_tight.mp3",
+  "sourceSHA256": "efdb3034d1a6e6ee21fc6995f820558bad5637b01d55ed700a257bfc05ceeac8",
+  "originalShortEditSeconds": 30.646984,
+  "timingPrecision": "Edit boundaries are reconstructed from saved cut data and corroborated by fresh ASR, not manually aligned phonemes.",
+  "cues": [
+    {
+      "piece": 1,
+      "start": 0,
+      "end": 2.853,
+      "speaker": "Zoe",
+      "source_speaker_label": "Zoe",
+      "text": "I'm on a scale of one to ten. How batshit crazy are you?",
+      "source_in": 256.572,
+      "source_out": 259.425,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 2,
+      "start": 2.853,
+      "end": 4.414,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "Well, I think I'm pretty drunk,",
+      "source_in": 259.67,
+      "source_out": 261.231,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 3,
+      "start": 4.414,
+      "end": 7.472,
+      "speaker": "Zoe",
+      "source_speaker_label": "Zoe",
+      "text": "What kind of girl is your girl?",
+      "source_in": 272.426,
+      "source_out": 275.484,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 4,
+      "start": 7.472,
+      "end": 9.268,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "I would say a size zero",
+      "source_in": 277.689,
+      "source_out": 279.485,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 5,
+      "start": 9.268,
+      "end": 11.532,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "with a C or a D",
+      "source_in": 280.019,
+      "source_out": 282.283,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 6,
+      "start": 11.532,
+      "end": 12.69,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "boob job cup,",
+      "source_in": 282.757,
+      "source_out": 283.915,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 7,
+      "start": 12.69,
+      "end": 13.662,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "very thin,",
+      "source_in": 286.195,
+      "source_out": 287.167,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 8,
+      "start": 13.662,
+      "end": 15.004,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "and totally shaved.",
+      "source_in": 287.472,
+      "source_out": 288.814,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 9,
+      "start": 15.004,
+      "end": 18.057,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "No hair should be below the eyelashes.",
+      "source_in": 289.198,
+      "source_out": 292.251,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 10,
+      "start": 18.057,
+      "end": 19.289,
+      "speaker": "Offscreen voice",
+      "source_speaker_label": "Jessie Jane",
+      "text": "None of that shit. No.",
+      "source_in": 148.847,
+      "source_out": 150.079,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 11,
+      "start": 19.289,
+      "end": 22.991,
+      "speaker": "Zoe",
+      "source_speaker_label": "Zoe",
+      "text": "How much meth have you done today?",
+      "source_in": 318.93,
+      "source_out": 322.632,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 12,
+      "start": 22.991,
+      "end": 24.372,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "Well, I haven't done meth,",
+      "source_in": 322.732,
+      "source_out": 324.113,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 13,
+      "start": 24.372,
+      "end": 25.853,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "but I did a little",
+      "source_in": 324.463,
+      "source_out": 325.944,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 14,
+      "start": 25.853,
+      "end": 28.167,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "of Miley Cyrus' ecstasy,",
+      "source_in": 326.254,
+      "source_out": 328.568,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 15,
+      "start": 28.167,
+      "end": 30.068,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "and then I did several beers.",
+      "source_in": 329.002,
+      "source_out": 330.903,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    },
+    {
+      "piece": 16,
+      "start": 30.068,
+      "end": 30.647,
+      "speaker": "Man",
+      "source_speaker_label": "Drunk guy",
+      "text": "Peace out.",
+      "source_in": 331.232,
+      "source_out": 331.811,
+      "timing_basis": "cumulative saved edit pieces; includes small speech padding"
+    }
+  ],
+  "plannedPictureWindows": [
+    {
+      "shot": 1,
+      "start": 0,
+      "end": 7.472,
+      "framing": "opening medium two-shot",
+      "pieces": [
+        1,
+        2,
+        3
+      ],
+      "generation_seconds": 8,
+      "editorial_duration": 7.472,
+      "proposed_test_tail_silence": 0.528,
+      "reference_local_time_mapping": "global = local + 0.000; proposed trailing scratch silence excluded",
+      "reference_status": "planned; audio slice not created"
+    },
+    {
+      "shot": 2,
+      "start": 7.472,
+      "end": 18.057,
+      "framing": "man medium close-up",
+      "pieces": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "generation_seconds": 11,
+      "editorial_duration": 10.585,
+      "proposed_test_tail_silence": 0.415,
+      "reference_local_time_mapping": "global = local + 7.472; proposed trailing scratch silence excluded",
+      "reference_status": "planned; audio slice not created"
+    },
+    {
+      "shot": 3,
+      "start": 18.057,
+      "end": 22.991,
+      "framing": "Zoe reaction and question close-up",
+      "pieces": [
+        10,
+        11
+      ],
+      "generation_seconds": 5,
+      "editorial_duration": 4.934,
+      "proposed_test_tail_silence": 0.066,
+      "reference_local_time_mapping": "global = local + 18.057; proposed trailing scratch silence excluded",
+      "reference_status": "planned; audio slice not created"
+    },
+    {
+      "shot": 4,
+      "start": 22.991,
+      "end": 30.647,
+      "framing": "closing medium two-shot",
+      "pieces": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "generation_seconds": 8,
+      "editorial_duration": 7.656,
+      "proposed_test_tail_silence": 0.344,
+      "reference_local_time_mapping": "global = local + 22.991; proposed trailing scratch silence excluded",
+      "reference_status": "planned; audio slice not created"
+    }
+  ],
+  "laterExtendedMaster": {
+    "path": "3d-pass-01/audio/3d-master-exact.wav",
+    "seconds": 36.468004535147394,
+    "pcmSHA256": "8a7d18210e569b1be014534f2c004b2b744200b1bf9e48e6b682c0f58cb0d1da",
+    "revision": "Remove Peace out and append compliments and shared laughter."
+  },
+  "evidence": [
+    "planning/timing.json",
+    "3d-pass-01/timing.json"
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "scope": "Video workbench, reviewed 2026-12-10. Paths are relative to the original workbench. File SHA-256 is a snapshot fingerprint; pcmSHA256 is decoded WAV sample data. Folder entries identify archive groups rather than an exhaustive file list.",
+  "sourceChats": [
+    {
+      "id": "01a1d0f1-a4bb-72a3-a43d-2f51aa110624",
+      "scope": "Production, user approvals and raw-take direction",
+      "keyTurns": {
+        "stillOnly": "01a21f39-9fe5-7b10-8858-7fa9b0cab9c0",
+        "rawDirection": "01a21f49-8a60-7052-b01c-2b934eeedde0",
+        "styleLock": "01a21ec3-ab84-7782-bed1-d7172a27e154"
+      }
+    },
+    {
+      "id": "01a21c88-1fd8-7451-80ad-e1cb16400a6d",
+      "scope": "Pulpo transcript, excerpt shortlist and alternate cuts"
+    },
+    {
+      "id": "01a21f5b-34ac-7311-95c7-ad39abf00596",
+      "scope": "CapCut audio decision, pickup revisions and export investigation",
+      "keyTurns": {
+        "embeddedSound": "01a21f64-eb45-73d1-8209-fa6b3e8f7e25",
+        "untrimmedSources": "01a21f8d-7c93-7d63-9203-4d5a521c00b4",
+        "export": "01a2201d-9ba9-7953-9acd-b2432ed68641"
+      }
+    }
+  ],
+  "folders": [
+    {
+      "path": "3d-listening-insert-01",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "3d-pass-01",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "3d-pass-02",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "capcut-layered-edit-v01",
+      "role": "Pulpo editor revisions, media and export investigation"
+    },
+    {
+      "path": "clay-pass-01",
+      "role": "Look-development stills and reference source archive"
+    },
+    {
+      "path": "clay-video-pass-01",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "images",
+      "role": "Look-development stills and reference source archive"
+    },
+    {
+      "path": "midjourney_session (6)",
+      "role": "Look-development stills and reference source archive"
+    },
+    {
+      "path": "planning",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "pulpo-Zoe-midjourney-v01-ink-render",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-audio-60s-v01",
+      "role": "Pulpo source review, auditions and audio edit development"
+    },
+    {
+      "path": "pulpo-character-sheets-B-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-character-sheets-B-v02-hardhat",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-close-controls-broll-v02",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-development-01",
+      "role": "Pulpo source review, auditions and audio edit development"
+    },
+    {
+      "path": "pulpo-draft-test-15s-v01",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v02",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v03-weak-reference",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v04-photo-only",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v05-illustrative-render",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v06-nose-gap-scruff",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v07-selected-repair",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-only-original-zoe-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duane-original-prompt-reset-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-duo-cohesion-02",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-ending-oner-v07",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-fresh-hardhat-01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-fresh-hardhat-02-real-likeness",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-fresh-hardhat-03-sculpted-likeness",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-full-60s-coordinated-v01",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-hardhat-animation-test-01",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-ink-render-language-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-locked-test-v01",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-neon-goggles-and-CGI-v03",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-opening-15s-prompt-only-v02",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-opening-16s-audio-priority-v03",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-opening-audio-priority-v03",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-painted-cgi-reset-01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-production-sheets-v01",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-radical-wardrobe-v02",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    },
+    {
+      "path": "pulpo-zoe-active-fire-laugh-v08",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-zoe-big-firelit-laugh-v06",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "pulpo-zoe-fire-reaction-v05",
+      "role": "Pulpo proof, draft, raw sequence or supplemental take"
+    },
+    {
+      "path": "sequence",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "tests",
+      "role": "AVN planning, look, animation or editorial archive"
+    },
+    {
+      "path": "zoe-round-black-goggles-v04",
+      "role": "Pulpo identity, material, references and wardrobe iterations"
+    }
+  ],
+  "files": [
+    {
+      "path": "edit_drunk_tight.mp3",
+      "role": "AVN user-supplied audio edit",
+      "bytes": 526751,
+      "sha256": "efdb3034d1a6e6ee21fc6995f820558bad5637b01d55ed700a257bfc05ceeac8"
+    },
+    {
+      "path": "PROMPTS.md",
+      "role": "AVN original look-development prompts",
+      "bytes": 10904,
+      "sha256": "a6ebf04cdbdc15f23d31815c71b3775cf92b230eb0b9a2ea2076ade05d634fa1"
+    },
+    {
+      "path": "planning/production-plan.txt",
+      "role": "AVN intake, chosen stills and four-shot plan",
+      "bytes": 19381,
+      "sha256": "47bb93aa661fc051cd80c9a85865b59d66fc02a4d429f43e0d25995733079228"
+    },
+    {
+      "path": "planning/timing.json",
+      "role": "AVN source and edit clocks",
+      "bytes": 9392,
+      "sha256": "7025f38cd56776b2ec3e691be8d344c2402e0bea331e0a30a84ac7d5eba03a08"
+    },
+    {
+      "path": "planning/receipts/source-bindings.json",
+      "role": "AVN selected reference bindings",
+      "bytes": 1976,
+      "sha256": "0e4c5abfa4e74af2f8ee98d06ba9cfd9603450c47dd1ce2ede9b28fb9900decb"
+    },
+    {
+      "path": "exaggerated_caricature_of_a_cheerful_70_year_old_white_man_La_93f29b3b-e769-408b-ac99-c4682bba46e5_2.png",
+      "role": "AVN selected invented Vegas superfan",
+      "bytes": 2363585,
+      "sha256": "cf84d8ebabb38282b9647df97f04e8289c6df2f9c7bb35c6be4c32c017381c4f"
+    },
+    {
+      "path": "exaggerated_caricature_of_a_slim_petite_woman_in_her_thirties_1feeff7e-3c62-491a-9930-7163d2176f67_0.png",
+      "role": "AVN selected word-only Zoe design",
+      "bytes": 2374587,
+      "sha256": "c653689dfb4099ecdd7886c9f081a17cffe05a2663150f77546a751a5d3666a6"
+    },
+    {
+      "path": "tests/paper-cut-03/final-review.txt",
+      "role": "AVN cross-contamination and silent-style correction receipt",
+      "bytes": 2073,
+      "sha256": "62fd8e558a86f505f8eb5249e7c5313201a18a1e60ba867d22ada537b3750d07"
+    },
+    {
+      "path": "tests/paper-cut-04-audio-first/audio-comparison.json",
+      "role": "AVN generated waveform comparison and codec control",
+      "bytes": 533,
+      "sha256": "2f90332ca261a45c53f8acf4efff35814d22984ef14dd13770e6700780b463fc"
+    },
+    {
+      "path": "tests/paper-cut-05-expressive/visual-review.txt",
+      "role": "AVN sampled still-only acting review",
+      "bytes": 1757,
+      "sha256": "5d62f7deef9147e8d74d2aff468c620ea5d6c935908fb6e599dfdb5f7b563e0d"
+    },
+    {
+      "path": "sequence/pass-01/review-notes.txt",
+      "role": "AVN three-part paper assembly and known gaps",
+      "bytes": 1621,
+      "sha256": "a2ab9eeed295e4f39d301cb1b1e684d460b738bd235453c10af6ddcdd25f1d37"
+    },
+    {
+      "path": "sequence/pass-01/full-sequence-draft.mp4",
+      "role": "AVN historical paper review, generated audio",
+      "bytes": 12921507,
+      "sha256": "8ce9cd4e35576613f7046fac95e66a3721fafac11748d507666300ecec832634"
+    },
+    {
+      "path": "3d-pass-01/readme.txt",
+      "role": "AVN first 3D master and proposal scope",
+      "bytes": 1852,
+      "sha256": "47516b311f642c4346214c990de8dd594037825d402f6dbbe198571595b53732"
+    },
+    {
+      "path": "3d-pass-02/readme.txt",
+      "role": "AVN contextual 3D revision evidence",
+      "bytes": 1850,
+      "sha256": "434f25c0d245f6b3600233fe56a73ca22635a73d5c2da9412ae62c30949f50ad"
+    },
+    {
+      "path": "clay-pass-01/readme.txt",
+      "role": "AVN clay look development and prop grip issue",
+      "bytes": 2353,
+      "sha256": "a8bd7a45805f5e9036feccef4fb1cbd382173071e9c1b95a64004d00a9f644f0"
+    },
+    {
+      "path": "clay-video-pass-01/edit/qc.json",
+      "role": "AVN clay assembled master hash and limits",
+      "bytes": 1514,
+      "sha256": "1e13d3211e58528401602c47248b8faee7119d2dfb95df51045d6705df672102"
+    },
+    {
+      "path": "clay-video-pass-01/edit/Zoe-Magic-Claymation-v01-exact-audio.mov",
+      "role": "AVN historical clay edit with original master",
+      "bytes": 22893573,
+      "sha256": "b66293eaa2daa467cac306dec46424adb8b86a138c884fa8ba5c847629ee942e"
+    },
+    {
+      "path": "3d-pass-01/audio/3d-master-exact.wav",
+      "role": "AVN revised extended edit master",
+      "bytes": 6433034,
+      "sha256": "99fb87cad1560edd0d7eb995667c36cb257a9026bee11566e0b59c934ce69306",
+      "pcmSHA256": "8a7d18210e569b1be014534f2c004b2b744200b1bf9e48e6b682c0f58cb0d1da"
+    },
+    {
+      "path": "pulpo-development-01/audio/interview.m4a",
+      "role": "Pulpo Fetched source recording",
+      "bytes": 13277716,
+      "sha256": "d748b9eb0ea0e9994545959787475ed55aa7257ba81037bf54f215ab623604b0"
+    },
+    {
+      "path": "pulpo-audio-60s-v01/Duane-60s-origin-process-and-bursts.wav",
+      "role": "Pulpo approved 60-second decoded PCM master",
+      "bytes": 10584044,
+      "sha256": "e9795899edf42d52701d50ba7fad8a9973f67af78d5c62d0398107a582084704",
+      "status": "user-approved",
+      "pcmSHA256": "2cb40a719f23a2321d0011e13eaa3452b52c0c5ff1faf9f98dad9febac43f92b"
+    },
+    {
+      "path": "pulpo-locked-test-v01/audio/Pulpo-test-15s-exact-editorial-master.wav",
+      "role": "Pulpo locked 15-second PCM ending",
+      "bytes": 2646044,
+      "sha256": "633e7db959e3e18c2cefa52faec8e692579f469db7499b3f4747be1044ca53bd",
+      "status": "user-approved",
+      "pcmSHA256": "8e33c11894594dd8e729363695acb103dc272174419acd1e051f5976323228cf"
+    },
+    {
+      "path": "pulpo-development-01/interview-selection/extended-edits/quote-pulls/Q1-keeping-the-crowd-warm.wav",
+      "role": "Pulpo ending EDL source WAV",
+      "bytes": 472796,
+      "sha256": "576312561737f7932a8eb8c25307d5d30cad9bd9780e999e27aa66c8e15789cd",
+      "pcmSHA256": "283941a6c2b9d9248f8c62a145248ecd8fdcee820ac04ca87dfc25d6f69669a1"
+    },
+    {
+      "path": "pulpo-hardhat-animation-test-01/audio/exact-original.wav",
+      "role": "Pulpo ending EDL source WAV",
+      "bytes": 1996892,
+      "sha256": "a89257d22236ea142dee983be0911231aef7d8b63fa6e2ef8616e91dce8c335d",
+      "pcmSHA256": "641f902f71e3634f4a14dd06c4dcdf49c9dc2197b6f666f07e3642b81aa8d608"
+    },
+    {
+      "path": "zoe-round-black-goggles-v04/Zoe-round-black-goggles-neon-chains-4K.png",
+      "role": "Face/bow/braid, neon coat, black round goggles, rainbow strapped megaphone, green chains, red cordless right-hand mic",
+      "bytes": 11898262,
+      "sha256": "7ca061644a483bf601b266bf5dc6d76395ac8fedd489623cd2d638846190f0c6",
+      "status": "user-approved",
+      "assetId": "b2eee7d2-eab2-8922-b922-6b24204de467",
+      "excludedFromBinding": "gray board, panels, fixed pose"
+    },
+    {
+      "path": "pulpo-production-sheets-v01/references/Duane-liked-gap-repair.jpeg",
+      "role": "Sculpted face, hardhat, thin glasses, scruff, modest nose, intact incisors/gap, scarf/jacket",
+      "bytes": 387714,
+      "sha256": "991035c88875c3aac6d0d6b75508489871c2938c49d2ae3558610f3e769f1e85",
+      "status": "hearted selected design",
+      "assetId": "102e2832-98cd-41f4-8c67-b0c2ab5dbb16",
+      "excludedFromBinding": "studio background, fixed smile, unseen body"
+    },
+    {
+      "path": "pulpo-neon-goggles-and-CGI-v03/Pulpo-night-dimensional-CGI-v03.png",
+      "role": "Original rusty machine, solid painted CGI and night lighting",
+      "bytes": 12343323,
+      "sha256": "72f1d6500699f37a0770c6ac5d9ee297cfd0771c088cfc4e5d60ca1a429e7b30",
+      "status": "adopted under current user style lock",
+      "assetId": "bf7a51b1-4244-8df3-af17-80f70879e495",
+      "excludedFromBinding": "engineering-exact geometry, mandatory framing/flame chronology"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/takes/01-opening-approved-raw.mp4",
+      "role": "Pulpo full raw take 01",
+      "bytes": 11641953,
+      "sha256": "9e07ad5ccb277362801239a147be1555808acf8a9f5c2739d10578bfc8f2c149",
+      "status": "approved opening approach",
+      "assetId": "e1e1faf5-0c2c-82ad-9287-68c9d63df887",
+      "frames": 385,
+      "seconds": 16.041667
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/takes/02-origin-and-build-raw.mp4",
+      "role": "Pulpo full raw take 02",
+      "bytes": 12351496,
+      "sha256": "905fce28a4c0fe667b032e7f84bfc1e48c26d42326dc190cf59290d014f94467",
+      "status": "candidate",
+      "assetId": "f0c90626-6be0-8e9a-a3bf-ea08fe6e6ceb",
+      "frames": 481,
+      "seconds": 20.041667
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/takes/03-found-object-artist-raw.mp4",
+      "role": "Pulpo full raw take 03",
+      "bytes": 7817788,
+      "sha256": "fa48940e3435460b50c2ffa5d217c42ea0aed450717ccac417fda632bdc459d7",
+      "status": "candidate",
+      "assetId": "4c4dbbd6-5e6a-871f-9d87-06d43c77b6ab",
+      "frames": 289,
+      "seconds": 12.041667
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/takes/04-fire-reaction-and-laugh-raw.mp4",
+      "role": "Pulpo full raw take 04",
+      "bytes": 11333755,
+      "sha256": "229a811ab9b85606cec26fb85cb0d1f3ba0cbf9cb033e3c2a1eb5cabb2e310e9",
+      "status": "candidate",
+      "assetId": "50832ce3-bb3c-8f5f-b52c-b58df5124e39",
+      "frames": 361,
+      "seconds": 15.041667
+    },
+    {
+      "path": "pulpo-zoe-active-fire-laugh-v08/Zoe-active-fire-laugh-full-take.mp4",
+      "role": "Pulpo full silent fire laugh v08",
+      "bytes": 4976786,
+      "sha256": "3643836fcbad588e685bc34bac797fdee0c6f5d94a384177e9b6af9d26d9f956",
+      "assetId": "4a585160-d87d-870d-8492-cb0386f8dc1f",
+      "frames": 145,
+      "seconds": 6.041667
+    },
+    {
+      "path": "pulpo-development-01/interview-selection/shortlist.md",
+      "role": "Pulpo audio shortlist and reaction reel",
+      "bytes": 6042,
+      "sha256": "9d1fdc962010233832d627fa08d2187d1a5deca041faab09d43228a83c6b7f0b"
+    },
+    {
+      "path": "pulpo-development-01/interview-selection/extended-edits/extended-edits.md",
+      "role": "Pulpo optional alternate audio structures",
+      "bytes": 5090,
+      "sha256": "725ec556e249c9199878dbee58cf47fc144da6f902f7a7fcbd4959e70a48ccd4"
+    },
+    {
+      "path": "pulpo-development-01/research/reference-sources.json",
+      "role": "Pulpo documentary reference provenance",
+      "bytes": 1880,
+      "sha256": "1dab10ce99b8b214cfa1ea4d65a8c4007f8ed3d56dea9db3cf709ddcd51d95f1"
+    },
+    {
+      "path": "pulpo-development-01/references/mecanico-original-official.jpg",
+      "role": "Original rusty machine photo",
+      "bytes": 691828,
+      "sha256": "ce2fdfb50a6849994c90339ec817610fe3015957c781a61b57530ef71fa1dad3"
+    },
+    {
+      "path": "pulpo-development-01/references/mecanico-night-2014.jpg",
+      "role": "Original machine at night",
+      "bytes": 119122,
+      "sha256": "1abe0965b424290faffa1efe67e4e3549d5aaa72f2c36030ec8d8b1f055cedf6"
+    },
+    {
+      "path": "pulpo-development-01/references/duane-official-workshop.jpg",
+      "role": "Duane documentary portrait",
+      "bytes": 379715,
+      "sha256": "64e6284134cad3ebed0e4520422f6e73f264c37406d4004a71b584eeb115445d"
+    },
+    {
+      "path": "pulpo-audio-60s-v01/edit-receipt.json",
+      "role": "Pulpo 60s source mapping",
+      "bytes": 4178,
+      "sha256": "9eafd0ab4c7ad68b1266ac6f4917b5479372e4985e36454543b6067d46fa5795"
+    },
+    {
+      "path": "pulpo-locked-test-v01/reference-lock.json",
+      "role": "Pulpo approved visual anchors and scope",
+      "bytes": 9944,
+      "sha256": "b85d9a89ed4062f9299d027f9802c7647b9b8969692ad9daf94e59f0e2bc01d6"
+    },
+    {
+      "path": "pulpo-locked-test-v01/style-lock.json",
+      "role": "Pulpo material and prop locks",
+      "bytes": 1043,
+      "sha256": "24a930751cdff4e48d3c6fe80036142363414b8959558f4d7d2c41d350a193a6"
+    },
+    {
+      "path": "pulpo-locked-test-v01/speech-cues.json",
+      "role": "Pulpo 15s historical source-derived cue ledger",
+      "bytes": 2627,
+      "sha256": "4618a4cbdd61b296877b3957eb7f6a47253b63d35016aa5491f3d7dbe2cf5324"
+    },
+    {
+      "path": "pulpo-locked-test-v01/audio/edl.json",
+      "role": "Original hard-coded ending EDL",
+      "bytes": 541,
+      "sha256": "c74f0b05f7a3f8990a369aadf0e1079a552d64e73375b2e25a905ca10d8cf26c"
+    },
+    {
+      "path": "pulpo-locked-test-v01/audio/audio-receipt.json",
+      "role": "Pulpo ending source map and PCM receipt",
+      "bytes": 1937,
+      "sha256": "260f4b97732300330c1151e01556836bfbf7a72e6d874a5d3cb01ee66cf0d5e5"
+    },
+    {
+      "path": "pulpo-draft-test-15s-v01/Pulpo-15s-draft-exact-original-audio.mov",
+      "role": "Pulpo first historical ending edit, exact source audio",
+      "bytes": 7742704,
+      "sha256": "3664733f0399d4ea59a9b7ed6346e99b2f1585ee4cec934284cc9a47cfcef3a2"
+    },
+    {
+      "path": "pulpo-duane-original-prompt-reset-v01/original-Zoe-expression-prompt.txt",
+      "role": "Original CGI Zoe rendering source",
+      "bytes": 4555,
+      "sha256": "6d740fc36afbbf290b8dd53afdb6d4ddfedabe412749c73e44f4b627c60fda51"
+    },
+    {
+      "path": "pulpo-duane-midjourney-v07-selected-repair/result.json",
+      "role": "Duane local likeness and mouth repair receipts",
+      "bytes": 4419,
+      "sha256": "bdfcbaa67800d5e57f22c43eccf0af316608b4ffd737d5d08b666efb38ebba59"
+    },
+    {
+      "path": "pulpo-close-controls-broll-v02/close-rail-empty-night.png",
+      "role": "Empty near-rail staging proof",
+      "bytes": 13062371,
+      "sha256": "037fc33686c2f616975401a43336ce8b84626fe9c3ffe0408a6bc5c676aec5df"
+    },
+    {
+      "path": "pulpo-close-controls-broll-v02/close-rail-duo-button-proof.png",
+      "role": "Paired near-rail proof with proposed controller",
+      "bytes": 15404973,
+      "sha256": "fd5e49d3db602503f7b3f851b249aaa693f3106f4e609b5ab9025ea56d6e84f1"
+    },
+    {
+      "path": "pulpo-close-controls-broll-v02/results-and-review.json",
+      "role": "Silent b-roll review",
+      "bytes": 9744,
+      "sha256": "7294be8f01fa64ddb86c5cad902cddeb093456d4f6022c7235bdaf7a9a8cc245"
+    },
+    {
+      "path": "pulpo-full-60s-coordinated-v01/result-and-review.json",
+      "role": "Historical assembled minute review",
+      "bytes": 2223,
+      "sha256": "293b9569d39debed5941398a7e515304349b10ed8a4a1d83780a3cdfb0b8f3a1"
+    },
+    {
+      "path": "pulpo-opening-16s-audio-priority-v03/result-and-qc.json",
+      "role": "Pulpo 16s opening technical review",
+      "bytes": 4739,
+      "sha256": "6e3cc425a347c75b0434fcd0c7bd0bd928c2439b90547fb3fee699cf2db035cb"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/direction-lock.json",
+      "role": "Pulpo still-only raw direction approved in chat",
+      "bytes": 3745,
+      "sha256": "c264a7f11762ccad4d8aa395fec42a6361976e9e534584d7ec721dd93af72b06"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/audio-and-delivery-plan.json",
+      "role": "Pulpo raw-take offsets and tails",
+      "bytes": 3268,
+      "sha256": "63c28659ad8de72d0234e0d591e10f7fada641af8120fb9971ab2db9026bf572"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/requests.json",
+      "role": "Immutable historical requests",
+      "bytes": 38547,
+      "sha256": "0b5f70df4422aa1d0d02cb2185d3ae473edebf2142f2cb72ec1caee0dab33c1e"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/visual-review.json",
+      "role": "Pulpo sampled frame QC",
+      "bytes": 1367,
+      "sha256": "4aef2cad517f3d26513c62f517ec353ace047cb7ef808ef76832b7a1c190867d"
+    },
+    {
+      "path": "pulpo-independent-raw-takes-v04/raw-takes-manifest.json",
+      "role": "Pulpo raw delivery hashes and costs",
+      "bytes": 2289,
+      "sha256": "20e8de2e2fa3bc9dd811a4222fb8c54713064397e2e4e3a8c4bf639d080f1113"
+    },
+    {
+      "path": "pulpo-ending-oner-v07/result-and-review.json",
+      "role": "Pulpo one-shot ending QC",
+      "bytes": 2661,
+      "sha256": "a76363e054128f8735141fe8ca55f14cc83b7ec59fc164d07d33db2c16fd571f"
+    },
+    {
+      "path": "pulpo-ending-oner-v07/Pulpo-ending-15s-one-shot-raw.mp4",
+      "role": "Full alternative Pulpo ending",
+      "bytes": 9965796,
+      "sha256": "6d7b070f56bdc632e72006ad93e1ef511f13f43283996940ce589091ea5e00c6"
+    },
+    {
+      "path": "pulpo-zoe-active-fire-laugh-v08/result-and-review.json",
+      "role": "Pulpo v08 silent reaction review",
+      "bytes": 900,
+      "sha256": "79ab924e3473393615344ba88070c2b0b11a401bbe14e02774b0b70d6cd746be"
+    },
+    {
+      "path": "capcut-layered-edit-v01/delivery.json",
+      "role": "Saved append revision, embedded audio choice",
+      "bytes": 2019,
+      "sha256": "427271ff0af176a272af75940c2e287d83e5a6c0cd9ab65a34546000f5c39dcd"
+    },
+    {
+      "path": "capcut-layered-edit-v01/full-ending-takes/saved.json",
+      "role": "CapCut saved snapshot with untrimmed selects",
+      "bytes": 11850,
+      "sha256": "a3a52200b72c80f1f48823a13cf6d6ea0fef2f9a9d658bb7f0726c4b53dcbe82"
+    },
+    {
+      "path": "capcut-layered-edit-v01/pickups/capcut-placements.json",
+      "role": "CapCut dialogue and reaction pickup positions",
+      "bytes": 1271,
+      "sha256": "895487d8846dccb6cd0fe5c7efe9120b08dcb98bcc3f00e9384a4b71dc7a9454"
+    },
+    {
+      "path": "capcut-layered-edit-v01/export-check/web-timeline.json",
+      "role": "Later export investigation timeline snapshot",
+      "bytes": 12645,
+      "sha256": "a0395ecf0a00c97941a77d930d963212c61451ee866d8e351906612efad01562"
+    },
+    {
+      "path": "capcut-layered-edit-v01/export-check/export-vs-timeline.jpg",
+      "role": "Checked export frames and timeline gaps",
+      "bytes": 240320,
+      "sha256": "2ec4eaad5055fd36562b52c1a0d235d541fa05fa969b3bdfde3a9b8f2b74c600"
+    },
+    {
+      "path": "tests/paper-cut-04-audio-first/prompt.txt",
+      "role": "Exact historical prompt",
+      "bytes": 3507,
+      "sha256": "7f426fbf42cc4aefac23337fd47a6f320b8b6132cf9e57faad6fdff87401c034",
+      "trackedCopy": "cases/prompts/avn-paper-audio-first.txt"
+    },
+    {
+      "path": "tests/paper-cut-05-expressive/prompt.txt",
+      "role": "Exact historical prompt",
+      "bytes": 8173,
+      "sha256": "482177275862ca43da586c37ba69d2aa3ab01e97a6be121cffd4909f11a485db",
+      "trackedCopy": "cases/prompts/avn-paper-expressive.txt"
+    },
+    {
+      "path": "3d-pass-02/prompts/B-eyelashes.txt",
+      "role": "Exact historical prompt",
+      "bytes": 9770,
+      "sha256": "539414ef0eb7cde5ab57cc37b1ea3a773b832c8bcf47588b3b8651a7fb994ad1",
+      "trackedCopy": "cases/prompts/avn-cgi-eyelashes.txt"
+    },
+    {
+      "path": "pulpo-opening-16s-audio-priority-v03/prompt.txt",
+      "role": "Exact historical prompt",
+      "bytes": 10732,
+      "sha256": "82b47ff51c00de4921da480f2ec49ca961cced2e57784e3b369f3b06fdb85fac",
+      "trackedCopy": "cases/prompts/pulpo-opening-16s.txt"
+    },
+    {
+      "path": "pulpo-zoe-active-fire-laugh-v08/prompt.txt",
+      "role": "Exact historical prompt",
+      "bytes": 3189,
+      "sha256": "7eaaef2759d965e68e615f9ad7dd4a466edfde562a64b5a9324ad16e6d5b1b86",
+      "trackedCopy": "cases/prompts/pulpo-fire-laugh.txt"
+    }
+  ]
+}

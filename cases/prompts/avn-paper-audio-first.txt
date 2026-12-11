@@ -1,0 +1,25 @@
+【Generation Goal】
+Animate Zoe interviewing the older man outside the AVN convention in a highly expressive, playful paper-collage style, guided by the image references and the supplied original dialogue recording. Generate new framing and staging from references only; no locked first frame.
+
+【Audio Priority】
+@Audio1 is the original dialogue performance to reuse, not a sample for a new voice or a newly written performance. Use the speech in that recording as the dialogue soundtrack. Preserve its actual words, speakers, vocal identity, pitch, accent, slurring, breaths, pauses and timing. Match visible mouth movement to that recording.
+The first voice in @Audio1 belongs to Zoe asking her complete question. The second voice belongs to the man delivering his complete answer. He must finish the entire final sentence before the scene ends. There is no additional spoken script to read aloud.
+The energetic acting directions below apply to visible faces and bodies only; they do not change the recorded voices or delivery. Keep the quiet tail as quiet reaction time. Add no words, laughter audio, music, sound effects, voice transformations or other speech.
+
+【Image Reference Roles】
+@Image1 defines one Zoe's full costume, giant head, long nose, purple makeup, sparkly bow, single purple-to-blue braid, petite dressed silhouette and huge toothy grin. Ignore its gray presentation background and rectangular border.
+@Image2 defines one older man's original face, hair, amber glasses, full costume, gold jewelry, tattoos and cocktail. Ignore its gray presentation background and rectangular border.
+@Image3 refines the same Zoe's face geometry and makeup, not her resting expression.
+@Image4 refines the same man's detailed face and tipsy eyelids, not a requirement to hold still.
+@Image5 defines the well-lit Vegas street outside the AVN entrance, warm marquee, neon and night setting.
+@Image6 defines Zoe's black microphone and its square flag with pink kissing lips.
+
+【Visible Acting and Editing】
+Zoe stays broadly toothy, fascinated and playful. Her eyes, brows, cheeks and smile change frequently; she leans in and gives lively microphone gestures. While the man speaks she reacts silently, without forming his words.
+The man looks at her with happy drunken confidence, expressive brows, loose shoulders and a crooked grin. Preserve his heavy eyelids and add a small tooth sparkle on one natural grin.
+Keep clear mutual eyelines. Use lively close-ups, a waist-up two-shot, snap punch-ins and brief cocktail/jewelry inserts. Let picture cuts follow speech beats and natural pauses in @Audio1. The recording runs continuously under all cuts. Do not force dialogue into preassigned shot durations.
+Begin with Zoe's question, follow the man's whole answer, and end with their smiling reaction during the existing quiet tail.
+
+【Material and Continuity】
+Use tactile riso ink, halftone, torn cream edges and shallow layered paper depth. Faces articulate fluidly; paper transitions, printed starbursts and small registration shifts provide visual energy. Texture effects remain visual only and never change the soundtrack.
+Keep each character as one individual with one head, two arms and two legs. Zoe's braid remains visibly hair and separate from her legs. Keep the lips mic in her right hand and cocktail in his right hand. Preserve the original costumes and recognizable faces. Keep foreground faces brightly lit, background adults clothed and peripheral, and the adult joke verbal.

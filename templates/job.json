@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "slug": "",
+  "title": "",
+  "outcome": "",
+  "audio": {
+    "source": "",
+    "provenance": "",
+    "useBasis": "",
+    "master": "",
+    "cues": ""
+  },
+  "people": [
+    {
+      "id": "",
+      "mode": "",
+      "anchor": "",
+      "identityEvidence": ""
+    }
+  ],
+  "look": {
+    "decision": "",
+    "staging": "",
+    "props": ""
+  },
+  "drafts": [
+    {
+      "id": "",
+      "request": "",
+      "stills": [
+        {
+          "path": "",
+          "role": "",
+          "excludes": ""
+        }
+      ],
+      "audioMode": "",
+      "audioClip": "",
+      "audioAssetId": ""
+    }
+  ],
+  "delivery": {
+    "aspectRatio": "9:16",
+    "mode": "raw-takes",
+    "timelineAudio": ""
+  }
+}

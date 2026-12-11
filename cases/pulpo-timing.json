@@ -1,0 +1,207 @@
+{
+  "source": "pulpo-development-01/audio/interview.m4a",
+  "sampleRate": 44100,
+  "masterFramesPerChannel": 2646000,
+  "master": "pulpo-audio-60s-v01/Duane-60s-origin-process-and-bursts.wav",
+  "masterPCM_SHA256": "2cb40a719f23a2321d0011e13eaa3452b52c0c5ff1faf9f98dad9febac43f92b",
+  "sourceToMasterCuts": [
+    {
+      "sourceIn": 206.58,
+      "sourceOut": 208.58,
+      "sourceSampleIn": 9110178,
+      "sourceSampleOutExclusive": 9198378,
+      "editIn": 0.0,
+      "editOut": 2.0,
+      "speaker": "Duane",
+      "beat": "Introduction: name",
+      "pcmSHA256": "5e565059af2b66635e23b70b8de31c7bba346b943cc83871cf731f3a6f43180d"
+    },
+    {
+      "sourceIn": 221.45,
+      "sourceOut": 223.45,
+      "sourceSampleIn": 9765945,
+      "sourceSampleOutExclusive": 9854145,
+      "editIn": 2.0,
+      "editOut": 4.0,
+      "speaker": "Zoe",
+      "beat": "Why an octopus?",
+      "pcmSHA256": "a7fa32e578a7fb39a5ea2cea2f744a9d483574a5f73e7c6c7b20ae5f21ef81a2"
+    },
+    {
+      "sourceIn": 223.7,
+      "sourceOut": 224.22,
+      "sourceSampleIn": 9865170,
+      "sourceSampleOutExclusive": 9888102,
+      "editIn": 4.0,
+      "editOut": 4.52,
+      "speaker": "Duane",
+      "beat": "Origin story opening: You know",
+      "pcmSHA256": "a4836565820a7514c5f6e1c675e1eb83278f9f96ce98950b9aa31379a5a10778"
+    },
+    {
+      "sourceIn": 225.72,
+      "sourceOut": 243.0,
+      "sourceSampleIn": 9954252,
+      "sourceSampleOutExclusive": 10716300,
+      "editIn": 4.52,
+      "editOut": 21.8,
+      "speaker": "Duane",
+      "beat": "Octopuses, Mexico, pulpo tacos, miniature idea",
+      "pcmSHA256": "365b067e66fc702f60e3295a000c543640bf6957e3067b74d548c65adabfb4e8"
+    },
+    {
+      "sourceIn": 243.6,
+      "sourceOut": 255.8,
+      "sourceSampleIn": 10742760,
+      "sourceSampleOutExclusive": 11280780,
+      "editIn": 21.8,
+      "editOut": 34.0,
+      "speaker": "Duane",
+      "beat": "Build miniature, scale it up, Jerry and six months",
+      "pcmSHA256": "a48d7b75b2c12c02480add265a5b89a6a0a4800556defa497db5d413d674ec30"
+    },
+    {
+      "sourceIn": 269.1,
+      "sourceOut": 272.2,
+      "sourceSampleIn": 11867310,
+      "sourceSampleOutExclusive": 12004020,
+      "editIn": 34.0,
+      "editOut": 37.1,
+      "speaker": "Duane",
+      "beat": "I see reusable stuff and collect it",
+      "pcmSHA256": "90dce0c4b581ffc3bb1fa031db1ba400cbeba4a1eb71741e8497ccda848ce648"
+    },
+    {
+      "sourceIn": 272.6,
+      "sourceOut": 277.3,
+      "sourceSampleIn": 12021660,
+      "sourceSampleOutExclusive": 12228930,
+      "editIn": 37.1,
+      "editOut": 41.8,
+      "speaker": "Duane",
+      "beat": "One day I will use it, without knowing how yet",
+      "pcmSHA256": "18db61ee4117e50286101c2f5ed0c361b9e57c4019bb5fbdc862ade89f2aaaa9"
+    },
+    {
+      "sourceIn": 277.4,
+      "sourceOut": 280.6,
+      "sourceSampleIn": 12233340,
+      "sourceSampleOutExclusive": 12374460,
+      "editIn": 41.8,
+      "editOut": 45.0,
+      "speaker": "Duane",
+      "beat": "Shop full of really cool stuff",
+      "pcmSHA256": "b823166434163ed52196b07808575e6e451d91c04dd229f4c26268082a1be8a2"
+    }
+  ],
+  "endingStartsAtMasterSeconds": 45,
+  "endingSourceMap": [
+    {
+      "outputIn": 0,
+      "outputOut": 2.68,
+      "sourceIn": 218.43,
+      "sourceOut": 221.11,
+      "label": "Duane: keeping the crowd warm"
+    },
+    {
+      "outputIn": 2.68,
+      "outputOut": 14,
+      "sourceIn": 293.48,
+      "sourceOut": 304.8,
+      "label": "Continuous And/bursts/Oh my God/cigarette joke/laughter"
+    },
+    {
+      "outputIn": 14,
+      "outputOut": 15,
+      "source": null,
+      "label": "Explicit 1.00s digital silence, reaction-only working tail"
+    }
+  ],
+  "endingCueClock": "local 15s editorial master. Historical ASR labels under the roar remain uncertain.",
+  "endingCues": [
+    {
+      "start": 0.08,
+      "end": 2.48,
+      "speaker": "Duane",
+      "text": "And you know, actually, right now, we're keeping the crowd warm.",
+      "sourceIn": 218.51,
+      "sourceOut": 220.91,
+      "confidence": "ASR wording/timing; no fresh listening certification"
+    },
+    {
+      "start": 2.68,
+      "end": 2.85,
+      "event": "editorial join and source room tone"
+    },
+    {
+      "start": 2.85,
+      "end": 3.54,
+      "speaker": "Duane probable",
+      "text": "And—"
+    },
+    {
+      "start": 3.54,
+      "end": 6.68,
+      "event": "original propane bursts and overlap",
+      "secondBurst": 6.2
+    },
+    {
+      "start": 6.68,
+      "end": 8.3,
+      "speaker": "Zoe probable",
+      "text": "Oh my God!"
+    },
+    {
+      "start": 8.5,
+      "end": 11.66,
+      "speaker": "opening overlap uncertain; cigarette joke most consistent with Duane",
+      "text": "Excuse me. Excuse me while I light your cigarette."
+    },
+    {
+      "start": 11.55,
+      "end": 13.95,
+      "event": "original shared laughter; includes Zoe-consistent voice"
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "event": "explicit digital silence working tail"
+    }
+  ],
+  "takeRanges": [
+    {
+      "key": "01-opening-approved",
+      "masterIn": 0,
+      "masterOut": 15.2,
+      "generationSeconds": 16,
+      "paddingSeconds": 0.8
+    },
+    {
+      "key": "02-origin-and-build",
+      "masterIn": 15.2,
+      "masterOut": 34,
+      "generationSeconds": 20,
+      "paddingSeconds": 1.2
+    },
+    {
+      "key": "03-found-object-artist",
+      "masterIn": 34,
+      "masterOut": 45,
+      "generationSeconds": 12,
+      "paddingSeconds": 1.0
+    },
+    {
+      "key": "04-fire-reaction-and-laugh",
+      "masterIn": 45,
+      "masterOut": 60,
+      "generationSeconds": 15,
+      "paddingSeconds": 0.0
+    }
+  ],
+  "evidence": [
+    "pulpo-audio-60s-v01/edit-receipt.json",
+    "pulpo-locked-test-v01/audio/audio-receipt.json",
+    "pulpo-locked-test-v01/speech-cues.json",
+    "pulpo-independent-raw-takes-v04/audio-and-delivery-plan.json"
+  ]
+}

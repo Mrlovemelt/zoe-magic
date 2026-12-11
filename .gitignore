@@ -1,0 +1,35 @@
+# The original workbench lives beside the versioned production kit.
+# Add historical material to cases/ deliberately after review.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/docs/
+!/cases/
+!/templates/
+!/tools/
+!/.agents/
+!/projects/
+
+/projects/*
+!/projects/*/
+/projects/*/*
+!/projects/*/interview.md
+!/projects/*/job.json
+!/projects/*/decisions.md
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.mp4
+*.mov
+*.mxf
+*.webm
+*.zip
